@@ -33,10 +33,10 @@ const (
 func Manifest() sdk.Manifest {
 	return sdk.Manifest{
 		Key:           PluginKey,
-		DisplayName:   "禅道协同与无感同步",
+		DisplayName:   "禅道",
 		Category:      "registry",
 		CategoryLabel: "项目管理与协同",
-		Description:   "直连禅道 REST API v1（兼容 15.x~21.x 开源/企业/旗舰版，免装禅道端插件），与 Jira 插件同构交互：支持双边全动态实体类型映射（Product/Project/Execution/Story/Task/Bug）、多上级自动挂载与执行改排切边、HTML 富文本清洗、不死锁上线门禁、AI 上下文注入与分权 MCP 工具。",
+		Description:   "直连禅道 REST API v1（兼容 15.x~23.x 开源/企业/旗舰版，免装禅道端插件）。支持产品、项目、执行、需求、任务和缺陷的动态映射同步、HTML 清洗、上线门禁与分权 MCP 工具。",
 		Author:        "NexusCube Technology",
 		Version:       PluginVersion,
 		HomepageURL:   "https://github.com/NexusCube-Technology/nexuswork-plugin-zentao",
